@@ -4,10 +4,12 @@ Moki & Julio (AI-assisted) · version 1.0
 
 Every file in this archive: its purpose, its source in the working folder (paths relative to it), and whether it was sanitised ("yes": see PATCHES.md), copied byte for byte ("no"), or authored for this release ("new").
 
-329 files.
+337 files.
 
 | file | purpose | source | sanitised |
 |---|---|---|---|
+| `.nojekyll` | tells GitHub Pages to serve the viewer as plain files (added after the version 1.0 archive) | `new` | new |
+| `.zenodo.json` | archive metadata for Zenodo (added after the version 1.0 archive) | `new` | new |
 | `CITATION.cff` | document | `STAGE-V1/CITATION.cff` | new |
 | `CORRECTIONS.md` | document | `STAGE-V1/CORRECTIONS.md; atlas/PAPER.md` | new |
 | `FILELIST.md` | document | `new` | new |
@@ -340,6 +342,7 @@ Every file in this archive: its purpose, its source in the working folder (paths
 | `viewer/build/verify_report.json` | data (program input or output) | `atlas-viewer/build/verify_report.json` | yes |
 | `viewer/build/verify_viewer.py` | script or program input | `atlas-viewer/build/verify_viewer.py` | yes |
 | `viewer/core.js` | viewer page or script | `atlas-viewer/core.js` | no |
+| `viewer/data/c656-data.js` | viewer page or script: data of the "656 conics" tab (added after the version 1.0 archive) | `new` | new |
 | `viewer/data/y56-data.js` | viewer page or script | `atlas-viewer/data/y56-data.js` | no |
 | `viewer/index.html` | viewer page or script | `atlas-viewer/index.html` | yes |
 

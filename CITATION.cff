@@ -4,7 +4,10 @@ title: "The Y56 atlas: the real quartic surface with 56 lines, its symmetric pen
 authors:
   - name: "Moki & Julio"
 version: "1.0"
+date-released: "2026-11-20"
 doi: "10.5281/zenodo.24406738"
+repository-code: "https://github.com/Hashirama1337s/y56-atlas"
+url: "https://hashirama1337s.github.io/y56-atlas/viewer/"
 license: CC-BY-4.0
 keywords:
   - quartic surface
