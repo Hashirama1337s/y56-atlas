@@ -14,15 +14,19 @@ Moki & Julio · 2026 · version 1.0
 
 ## In plain words
 
-A quartic surface is everything that satisfies one polynomial equation of degree 4 in three-dimensional space. Some of these smooth curved surfaces contain perfectly straight lines lying in them from end to end. Degtyarev, Itenberg and Sertöz proved that a smooth real quartic can hold at most 56 real lines, and that exactly one surface does it, up to a real change of coordinates; it is called Y56. (With complex lines allowed, the record is 64.)
+**The big question.** How many straight lines can lie on a curved surface? A quartic surface is everything that satisfies one polynomial equation of degree 4 in three-dimensional space, and some smooth ones contain straight lines from end to end. Degtyarev, Itenberg and Sertöz proved that a smooth real quartic holds at most 56 real lines, and that exactly one surface does it, up to a real change of coordinates; it is called **Y56**. (With complex lines allowed, the record is 64.)
 
-This atlas writes out everything Y56 carries: all 56 lines in exact coordinates using only whole numbers and $`\sqrt2`$, its 188 curved conics, its 32 symmetries, and the six different "real faces" the same equation shows when "real" is read in different ways.
+**The picture.** A combination lock. Turn the number 3 in Y56's equation into a dial $`s`$ (after a rescaling of coordinates, Y56 itself sits at $`s = 3\cdot 2^{-1/4}`$, not at 3). Forty lines ride along at every setting. Sixteen more must satisfy three equations in only two unknowns, like three tumblers that line up at a single number, so they appear only where $`2s^4 = 81`$ (over the complex numbers all four roots give Y56). On the real dial that is $`s = \pm 3\cdot 2^{-1/4}`$, and the 16 lines are real only at the positive setting: Y56, with all 56 lines real. **Where the picture breaks.** The lock has other special settings. At $`s = 0`$ the surface is the Fermat quartic in disguise (the same surface over the complex numbers; its real points differ), with 48 lines and more symmetries; at $`s = 2`$ it pinches at 8 points, and 32 of the 40 lines merge in pairs.
 
-Then it turns one dial. The number 3 in the equation of Y56 becomes a free setting $`s`$, and the same 32 symmetries act at every setting (the Fermat member has more). Forty lines ride along the whole way (except at a wall, where 32 of them merge in pairs). Sixteen more lines appear only where $`2s^4 = 81`$ (over the complex numbers all four roots give Y56), because three equations in two unknowns agree only there. On the real dial that is $`s = \pm 3\cdot 2^{-1/4}`$; the 16 lines are real only at the positive setting, which is Y56 with all 56 lines real.
+**The surprise.** Y56 is not an isolated accident: it sits in a family, and its 16 extra lines arrive and leave together, at a setting where the surface gains new curves (a **Noether–Lefschetz point**). The surface and its record are Degtyarev, Itenberg and Sertöz's; families whose lines jump like this are known (Veniani, Bouyer, Barth–Sarti), and our method for the family's general member is Bouyer's.
 
-**A picture.** Think of the dial as a radio tuner: 40 lines are on air at every setting, and 16 more come in at exactly one station. **Where the picture breaks.** The tuner also has special settings of its own: at $`s = 0`$ the surface is the Fermat quartic in disguise (the same surface over the complex numbers; its real points differ), where the line count jumps to 48, and at $`s = 2`$ it pinches at 8 points.
+**What was missing.** Degtyarev, Itenberg and Sertöz wrote out 24 of the 56 lines. The full exact list, equations for the conics, this dial family and any picture of Y56 we did not find in print (searches of 19 and 20 November 2026; a search floor, not a clearance).
 
-The core finite facts, and the step that pins down the special setting, are re-checked by the Lean proof assistant down to its axioms.
+**Where we are.** All 56 lines in exact coordinates using only whole numbers and $`\sqrt2`$, 188 conics with equations, the 32 symmetries, the six "real faces" the equation shows when "real" is read in different ways, and the dial. The core finite facts, and the step that pins down the special setting, are re-checked by the Lean proof assistant down to its axioms. "No 57th line" rests on trusted software (Singular), not Lean, and some steps of the dial are written arguments; AI-assisted, not peer reviewed; full limits below.
+
+**Why it matters.** A record known through a proof becomes an object anyone can hold: spin it, read off any line, and replay its core facts by machine.
+
+**If you want to build on this.** Replay 21 exact checks from the shipped data in about 2 minutes (needs sympy): `cd core && python code/verify_all.py` ends with `SUMMARY: 21 checks, 21 PASS, 0 FAIL`.
 
 ## Start here
 
