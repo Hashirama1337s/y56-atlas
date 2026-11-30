@@ -267,6 +267,7 @@ Every file in this archive: its purpose, its source in the working folder (paths
 | `media/y56_to_fermat.gif` | picture or video | `morph/y56_to_fermat.gif` | no |
 | `media/y56_to_fermat.mp4` | picture or video | `morph/y56_to_fermat.mp4` | no |
 | `media/y56_wall.png` | picture or video | `morph/y56_wall.png` | no |
+| `paper.pdf` | the paper typeset as a PDF (title page, maths, figures); made from the Markdown by tools/make_pdf.py | new | new |
 | `pencil/README.md` | document | `new` | new |
 | `pencil/REPORT.md` | document | `s3-nl/REPORT.md` | yes |
 | `pencil/RESULT.md` | document | `s3-nl/RESULT-v2.md` | yes |
@@ -334,6 +335,7 @@ Every file in this archive: its purpose, its source in the working folder (paths
 | `pencil/sd16/sd16b.g` | script or program input | `s3-nl/sd16/sd16b.g` | no |
 | `pencil/special.log` | program transcript | `s3-nl/special.log` | no |
 | `pencil/special.sing` | script or program input | `s3-nl/special.sing` | no |
+| `tools/make_pdf.py` | typesets the paper as paper.pdf (Markdown, KaTeX, print to PDF) | new | new |
 | `viewer/BUILD-NOTES.md` | document | `atlas-viewer/BUILD-NOTES.md` | yes |
 | `viewer/build/build_data.py` | script or program input | `atlas-viewer/build/build_data.py` | yes |
 | `viewer/build/build_report.json` | data (program input or output) | `atlas-viewer/build/build_report.json` | no |

@@ -6,7 +6,7 @@
 
 Moki & Julio · 2026 · version 1.0
 
-**Read** [PAPER.md](PAPER.md) · **Explore** [the interactive viewer](https://hashirama1337s.github.io/y56-atlas/viewer/) · **Check** [RESULTS.md](RESULTS.md)
+**Read** [PAPER.md](PAPER.md) · **PDF** [paper.pdf](paper.pdf) · **Explore** [the interactive viewer](https://hashirama1337s.github.io/y56-atlas/viewer/) · **Check** [RESULTS.md](RESULTS.md)
 
 ![Y56 bent along the pencil toward the Fermat quartic; the real lines drop from 56 to 40, 24 and 8](media/y56_to_fermat.gif)
 
