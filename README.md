@@ -14,19 +14,45 @@ Moki & Julio · 2026 · version 1.0
 
 ## In plain words
 
-**The big question.** How many straight lines can lie on a curved surface? Take every point in space that satisfies one polynomial equation of degree 4, a **quartic surface**; some smooth ones contain straight lines from end to end. Degtyarev, Itenberg and Sertöz proved that a smooth real quartic holds at most 56 real lines, and that exactly one surface does it, up to a real change of coordinates. It is called **Y56**.
+**The question.** How many straight lines can lie on a curved surface? Take every point in space that satisfies one
+polynomial equation of degree 4, a **quartic surface**; some smooth ones contain straight lines from end to end.
+Degtyarev, Itenberg and Sertöz proved that a smooth real quartic holds at most 56 real lines, and that exactly one
+surface does it, up to a real change of coordinates. It is called **Y56**.
 
-**The picture.** A combination lock. Free one number in Y56's equation and it becomes a dial. Forty lines ride along the whole way. Sixteen more must satisfy three equations in only two unknowns, like three tumblers that line up only at special numbers, so they click into place at one setting, Y56, and vanish together the moment you turn away. **Where the picture breaks.** The dial has a few other special settings, where the line count changes for other reasons; they are listed under "What we found".
+**The analogy.** A combination lock. Free one number in Y56's equation (the coefficient 3) and it becomes a dial.
+Forty lines ride along the whole way round. Sixteen more must satisfy three equations in only two unknowns, like
+three tumblers that line up only at special numbers: here, only where 2s⁴ = 81, with s the dial. On the real dial
+that leaves two settings, and only at the positive one are the 16 lines real. So they click into place at one
+setting, Y56, and vanish together the moment you turn away. Where the picture breaks: the dial has a few other
+special settings, where the line count changes for other reasons (at s = 0 the surface is the Fermat quartic in
+disguise, with 48 lines; at s = 2 the surface pinches at 8 points and 32 of the 40 lines merge in pairs).
 
-**The surprise.** Y56 sits in a one-dial family, and its record rests on 16 lines that appear only where the surface is Y56 itself (real lines at just one setting of the real dial). The surface and its record are Degtyarev, Itenberg and Sertöz's; families whose lines jump like this are known from Veniani, Bouyer and Barth–Sarti.
+**The surprise.** Y56 sits in a one-dial family, and its record rests on 16 lines that appear only where the surface
+is Y56 itself (real lines at just one setting of the real dial). The surface and its record are Degtyarev, Itenberg
+and Sertöz's; families whose lines jump like this are known from Veniani, Bouyer and Barth–Sarti.
 
-**What was missing.** The three authors wrote out 24 of the 56 lines. The full exact list, equations for the conics, this dial family and any picture of Y56 we did not find in print (searches of 19 and 20 November 2026; a search floor, not a clearance).
+**What nobody knew.** The three authors wrote out 24 of the 56 lines. The full exact list, equations for the conics,
+this dial family and any picture of Y56 we did not find in print (searches of 19 and 20 November 2026; a search
+floor, not a clearance).
 
-**Where we are.** All 56 lines in exact coordinates, using only whole numbers and $`\sqrt2`$, with the core facts re-checked by the Lean proof assistant down to its axioms. AI-assisted, not peer reviewed; some steps are written arguments rather than machine checks; full limits below.
+**Where we are.** All 56 lines are written in exact coordinates, using only whole numbers and $`\sqrt2`$. There were
+no sealed tests here; instead the results were checked by exact arithmetic, and the core facts were re-checked by the
+Lean proof assistant, a program that accepts a proof only if every step follows from its standard axioms. A replay of
+21 exact checks from the shipped data passes 21 of 21. The honest gaps: Lean proves that these 56 lines lie on the
+surface and are all different, but not that there is no 57th; that "exactly 56" rests on Singular, trusted algebra
+software. Some steps in the dial family are written arguments, not machine checks. Nothing here is peer reviewed.
 
-**Why it matters.** A record known through a proof becomes an object anyone can hold: spin it, read off any line, and replay its core facts by machine.
+**Why it matters.** A record known through a proof becomes an object anyone can hold: spin it, read off any line, and
+replay its core facts by machine.
 
-**If you want to build on this.** `cd core && python code/verify_all.py` replays 21 exact checks from the shipped data in about 2 minutes (needs sympy) and prints `SUMMARY: 21 checks, 21 PASS, 0 FAIL` with the run time.
+**Magic-trick line.** Nudge the dial a hair away from Y56 and 16 straight lines vanish at once, dropping the count from
+56 to 40; turn it back to the one exact setting and they all click into place.
+
+**Ceiling line.** The surface and its record of 56 are not ours, a kernel-checked proof that no 57th line exists is
+still missing, and with complex lines allowed the record for smooth quartics is 64.
+
+If you want to build on this, `cd core && python code/verify_all.py` replays 21 exact checks from the shipped data in
+about 2 minutes (needs sympy) and prints `SUMMARY: 21 checks, 21 PASS, 0 FAIL` with the run time.
 
 ## Start here
 
