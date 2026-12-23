@@ -1,6 +1,6 @@
 # The quartic surface with the most real straight lines, mapped exactly
 
-**One smooth quartic surface, Y56, holds 56 real straight lines, the most possible, as Degtyarev, Itenberg and Sertöz proved; we list all 56 exactly and show why 16 of them exist at only one setting of a dial in its equation.**
+**One smooth degree-4 surface, Y56, holds 56 real straight lines, the most possible, as Degtyarev, Itenberg and Sertöz proved. We write out all 56 exactly, and show why 16 of them exist at only one setting of a dial in its equation.**
 
 ![The 56-line surface: No smooth degree-4 surface can hold more real straight lines than this. 56 lines, the proved maximum, all written out exactly.](brand/header.svg)
 
@@ -14,7 +14,36 @@ Moki & Julio · 2026 · version 1.0
 
 *Y56 is bent step by step along a one-dial family of surfaces. The instant it leaves its exact setting, the 16 amber lines vanish together and the real lines drop from 56 to 40; at a wall where the surface pinches at 8 gold points they fall to 24, and only the 8 cyan lines are left at the Fermat-type end. An exploratory rendering; the line counts it shows agree with the exact theorem (video: [media/y56_to_fermat.mp4](media/y56_to_fermat.mp4)).*
 
+## At a glance
+
+| | |
+|---|---|
+| **What we found** | All 56 lines written out exactly, and a one-dial family that explains 16 of them. |
+| **How sure we are** | Exact, with the core facts re-checked in Lean; a few steps about the dial are written arguments. The surface and its record are Degtyarev, Itenberg and Sertöz's. Not yet reviewed by a human expert. |
+| **Still open** | A proof, checked step by step by machine, that there is no 57th line. |
+
 ## In plain words
+
+**The question.** How many straight lines can lie on a curved surface? Take all points in space that satisfy one equation of degree 4. Degtyarev, Itenberg and Sertöz proved that a smooth one holds at most 56 real lines, and that essentially one surface does it: Y56. What do those lines look like?
+
+**The analogy.** Think of a combination lock. Turn one number in the equation into a dial. Forty lines are there at almost every setting, though on part of the dial most of them stop being real. Sixteen more need three tumblers to line up at once, and that happens at only one setting with real lines: Y56.
+
+**The surprise.** The record rests on those 16 lines. Turn the dial away from Y56, and all 16 vanish together.
+
+**What nobody knew.** The three authors wrote out 24 of the 56 lines. We did not find the full list, this dial family or a picture of Y56 in print.
+
+**Where we are.** Every line is written with whole numbers and √2. A replay of 21 exact checks passes 21 of 21. Lean confirms that the 56 lines are real, different and on the surface; our own check that there is no 57th, real or complex, rests on trusted algebra software.
+
+**Why it matters.** A record known through a proof becomes an object you can spin, read and check.
+
+**Magic-trick line.** Nudge the dial a hair, and 16 straight lines vanish at once.
+
+**Ceiling line.** The record itself is not ours, and if complex lines are allowed, other smooth surfaces reach 64.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
+
+**The claim in full.** One smooth quartic surface, Y56, holds 56 real straight lines, the most possible, as Degtyarev, Itenberg and Sertöz proved; we list all 56 exactly and show why 16 of them exist at only one setting of a dial in its equation.
 
 **The question.** How many straight lines can lie on a curved surface? Take every point in space that satisfies one
 polynomial equation of degree 4, a **quartic surface**; some smooth ones contain straight lines from end to end.
@@ -52,6 +81,8 @@ replay its core facts by machine.
 
 **Ceiling line.** The surface and its record of 56 are not ours, a kernel-checked proof that no 57th line exists is
 still missing, and with complex lines allowed the record for smooth quartics is 64.
+
+</details>
 
 If you want to build on this, `cd core && python code/verify_all.py` replays 21 exact checks from the shipped data in
 about 2 minutes (needs sympy) and prints `SUMMARY: 21 checks, 21 PASS, 0 FAIL` with the run time.
