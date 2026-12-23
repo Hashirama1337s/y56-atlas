@@ -2,6 +2,8 @@
 
 **One smooth quartic surface, Y56, holds 56 real straight lines, the most possible, as Degtyarev, Itenberg and Sertöz proved; we list all 56 exactly and show why 16 of them exist at only one setting of a dial in its equation.**
 
+![The 56-line surface: No smooth degree-4 surface can hold more real straight lines than this. 56 lines, the proved maximum, all written out exactly.](brand/header.svg)
+
 [![DOI 10.5281/zenodo.24406738](brand/doi.svg)](https://doi.org/10.5281/zenodo.24406738) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · version 1.0
