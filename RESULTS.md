@@ -142,7 +142,7 @@ Where: `core/docs/SISTERS.md` section 6, item 1.
 
 ## The pencil (P1 to P11)
 
-P1 to P9 are the refereed statement (`pencil/RESULT.md`); a hostile referee re-derived them with independent code (`checks/pencil-referee/`). P10 and P11 were added afterwards.
+P1 to P9 are the refereed statement (`pencil/RESULT.md`); a strict referee re-derived them with independent code (`checks/pencil-referee/`). P10 and P11 were added afterwards.
 
 **P1. Smoothness.** X_s = {G_s = 0} is a smooth quartic K3 surface exactly when s^4 != 16; the discriminant is a constant times (s-2)(s+2)(s^2+4). The wall members are singular; at s = +-2 (the same surface up to (z1,z2) -> (i z1, i z2)) they have exactly 8 ordinary nodes; at s = +-2i the node count is not computed exactly.
 Status: EXACT. Where: `checks/pencil-referee/r3_disc.log`; three-parameter form `family/faces/c_fam.log`; the wall `family/wall/w1.log`. Lean: none.

@@ -1,4 +1,4 @@
-# Independent re-derivations by hostile referees
+# Independent re-derivations by strict referees
 
 Moki & Julio (AI-assisted) · 2026
 

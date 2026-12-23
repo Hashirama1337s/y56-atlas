@@ -2,7 +2,7 @@
 
 Moki & Julio (AI-assisted) · version 1.0
 
-Errors we made, found ourselves (or our referees found), and fixed before this release. Each one is a win: the shipped data, text and pictures are the corrected ones. Items 1 to 7 come from the core release (`core/`), items 8 to 10 from the pencil and the paper, items 13 to 17 from the final referee round (`checks/atlas-referee/`), items 11 and 12 from the final editing pass.
+Errors we made, found ourselves (or our referees found), and fixed before this release. Each one made the work better: the shipped data, text and pictures are the corrected ones. Items 1 to 7 come from the core release (`core/`), items 8 to 10 from the pencil and the paper, items 13 to 17 from the final referee round (`checks/atlas-referee/`), items 11 and 12 from the final editing pass.
 
 ## 1. The numeric pass misidentified 19 of 20 conic-pair planes
 
