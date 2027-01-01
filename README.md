@@ -2,7 +2,9 @@
 
 **One smooth degree-4 surface, Y56, holds 56 real straight lines, the most possible, as Degtyarev, Itenberg and Sertöz proved. We write out all 56 exactly, and show why 16 of them exist at only one setting of a dial in its equation.**
 
-![The 56-line surface: No smooth degree-4 surface can hold more real straight lines than this. 56 lines, the proved maximum, all written out exactly.](brand/header.svg)
+<p align="center"><a href="https://hashirama1337s.github.io/projects/y56-atlas/"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/plate-dark.svg"><img src="brand/plate-light.svg" width="58%" alt="A smooth blue surface with holes, cut off by a round window, crossed by straight yellow lines and sixteen straight red lines"></picture></a></p>
+
+<p align="center"><b>Nudge one number, and sixteen straight lines vanish.</b> The picture is drawn from this project's own numbers or equations. <a href="https://hashirama1337s.github.io/projects/y56-atlas/">Open it and move it yourself</a>.</p>
 
 [![DOI 10.5281/zenodo.24406738](brand/doi.svg)](https://doi.org/10.5281/zenodo.24406738) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
@@ -28,7 +30,7 @@ Moki & Julio · 2026 · version 1.0
 
 **The analogy.** Think of a combination lock. Turn one number in the equation into a dial. Forty lines are there at almost every setting, though on part of the dial most of them stop being real. Sixteen more need three tumblers to line up at once, and that happens at only one setting with real lines: Y56.
 
-**The surprise.** The record rests on those 16 lines. Turn the dial away from Y56, and all 16 vanish together.
+**The surprise.** The record rests on 16 special lines. Turn the dial away from Y56, and all 16 vanish together.
 
 **What nobody knew.** The three authors wrote out 24 of the 56 lines. We did not find the full list, this dial family or a picture of Y56 in print.
 
